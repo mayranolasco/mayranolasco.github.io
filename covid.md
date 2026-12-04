@@ -1,3 +1,5 @@
+[Covid](covid.html)
+ 
  --- 
 
 ## COVID-19 Case Rates by Zip Code, New York, 2020
