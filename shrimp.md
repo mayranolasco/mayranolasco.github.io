@@ -9,6 +9,7 @@
 **Tools:** ArcGIS Pro, ArcGIS Living Atlas, OpenStreetMap
 
 **Completed:** October 2026
+
 ![This map provides the most suitable locations for a shrimp farm in Nicoya, Costa Rica. The criteria taken into consideration is areas close to salt water, suitable land cover, close to roads, close to rivers and on flat ground. The most suitable areas are scored from 1-10, with 10 being the most suitable location. Additionally, the map has been color coated, with red being the least desirable area and green the most suitable area.](images/shrimp.png)
 ## The question
 The map provides the most suitable location to build a shrimp farm and also provides the lest suitable locations based on the land, water and access to roads.
