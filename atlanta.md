@@ -1,3 +1,6 @@
+[Atlanta](atlanta.html)
+
+--- 
  ## Atlanta Housing 
 The map displays the housing grades given to different cities in Atlanta. Cities were graded from A-D, making “A” a more desirable, sought out neighborhoods. The grading can help identify if there’s a correlation between lower graded areas and poverty in comparison to those cities with a higher grade level. The information can assist in determining which areas may need to address housing resources and determine whether discriminatory processes are still affecting the communities with the lower grades.
 
