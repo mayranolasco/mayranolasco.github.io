@@ -1,3 +1,3 @@
 [Resume](resume.html)
 
-___
+--- 
