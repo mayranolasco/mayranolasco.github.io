@@ -5,6 +5,7 @@
 
 --- 
 [Download as PDF](mayranolasco-resume.pdf)
+
 Objective
 Highly motivated detailed-oriented professional with a bachelor’s degree in criminal justice with over 18 years’ experience in the Fingerprint identification field seeking an opportunity to apply my analytical skills, research abilities and creative problem-solving capabilities for preventing and responding to crimes in a Crime Analyst role.
 Work Experience
