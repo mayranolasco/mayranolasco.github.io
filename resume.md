@@ -126,13 +126,23 @@ Affiliations / Training
 Court Testimony
 
 · Riverside Hall of Justice	July 31, 2025
+
 · Riverside Hall of Justice	March 21, 2024
+
 · Riverside Hall of Justice	June 16, 2022
+
 · Banning Justice Center February 25, 2020
+
 · Larson Justice Center March 22, 2019
+
 · Southwest Justice Center August 2018
+
 · Riverside Hall of Justice July 2018
+
 · Riverside Hall of Justice June 2016
+
 · Larson Justice Center February 2016
+
 · Banning Justice Center February 2015
+
 · Banning Justice Center February 2010
