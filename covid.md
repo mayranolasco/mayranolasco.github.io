@@ -1,6 +1,7 @@
 [Home](index.html) | [About](about.html) | [Resume](resume.html) |
 [Covid](covid.html) | [Atlanta](atlanta.html) |
 [Shrimp](shrimp.html) | [Cholera](cholera.html)
+
 ---
 
 ## COVID-19 Case Rates by Zip Code, New York, 2020
