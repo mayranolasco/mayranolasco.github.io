@@ -1,8 +1,8 @@
 [Home](index.html) | [About](about.html) | [Resume](resume.html) |
 [Covid](covid.html) | [Atlanta](atlanta.html) |
 [Shrimp](shrimp.html) | [Cholera](cholera.html)
+---
 
---- 
 # Mayra Nolasco
 I am currently a Supervising Fingerprint Examiner working on obtaining my Crime Analyst certificate in hopes of shifting my career towards becoming a crime and intelligence analyst in a real time crime center.
 ---
