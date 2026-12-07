@@ -7,21 +7,31 @@
 [Download as PDF](mayranolasco-resume.pdf)
 
 Objective
+
 Highly motivated detailed-oriented professional with a bachelor’s degree in criminal justice with over 18 years’ experience in the Fingerprint identification field seeking an opportunity to apply my analytical skills, research abilities and creative problem-solving capabilities for preventing and responding to crimes in a Crime Analyst role.
+
 Work Experience
+
 SUPERVISING FINGERPRINT EXAMINER | RIVERSIDE COUNTY SHERIFF’S DEPARTMENT CAL-ID | AUGUST 2020-PRESENT.
 Supervise the work of Fingerprint Examiners and Fingerprint Technicians; researches and develops methods of fingerprint comparison techniques; assists in the oversight of California Identification System (CAL-ID) projects; assists in developing training courses for Fingerprint Examiners, Technicians, and law enforcement personnel; analyze and compare difficult latent fingerprint/palm print comparisons; and performs other related duties as required. Troubleshoot and research issues with the livescans, ABIS, and Facial recognition systems. Perform the full range of supervisory duties and reports to a manager level position. Perform the more difficult assignments and function as working supervisors over a staff of subordinate Fingerprint Examiners, Technicians, and support personnel assigned to the CAL-ID bureau of the Sheriff's Department. 
+
 FINGERPRINT EXAMINER I/II | RIVERSIDE COUNTY SHERIFF’S DEPARTMENT CAL-ID | FEBRUARY 2015- AUGUST 2020.
 Analyze and compare latent fingerprints; code fingerprints for entry into an automated fingerprint identification system; and perform other related duties as required.  Perform primary skills in latent print preparation, known subject and digital image comparisons, and operate a variety of automated fingerprint identification systems. Perform in-depth analysis and comparisons of latent fingerprints recovered in criminal investigations in addition to ten-print card known subject comparisons.
+
 FINGERPRINT TECHNICIAN I/II | RIVERSIDE COUNTY SHERIFF’S DEPARTMENT CAL-ID | OCTOBER 2008- FEBRUARY 2015.
 Make comparisons of inked and computer image fingerprints; operate the Automated Fingerprint Identification System (AFIS); work cases for other law enforcement agencies in order to make fingerprint identifications; verify other Fingerprint Technician’s cases and perform related work as required. Processed facial recognition submissions, providing viable candidates to law enforcement agencies.
+
 CHILD SUPPORT OFFICER I/II | L.A. COUNTY CHILD SUPPORT SERVICES |2007-2008.          
 Served as the first contact for customers seeking assistance with new and existing child support cases. Answered complex and technical questions regarding process and procedures of cases. Verified participant’s employments and created new cases.
+
 ACCOUNT SERVICES REPRESENTATIVE I | WESCOM CREDIT UNION | 2006-2007.                                     
 Provided research and information for internal and external Members; offered support on all deposit products, and regulations; including basic and complex operational questions. Processed and distributed mail and processed ACH warehouse account conversions.
-BRANCH SUPPORT SERVICES SPECIALIST III | CREDIT UNION OF SOUTHERN CALIFORNIA 2001-2006.                   
+
+BRANCH SUPPORT SERVICES SPECIALIST III | CREDIT UNION OF SOUTHERN CALIFORNIA 2001-2006. 
 Provided research and information for internal and external Members; offered support on all deposit products and regulations; including basic and complex operational questions, account maintenance and loan transactions; promoted excellent customer service, company-wide teamwork with a focus on improvement of systems and operations. Served as a central regulatory research center (via telephone) for operations division and members.  Researched and answered questions regarding complex operational questions on accounts such as trusts, legal accounts, business accounts, court orders, account disputes, tax reporting, dormant accounts, decedent accounts and escheatment’s. Assisted in training the savings team on new/existing regulations and products/services. Responsible for creating and updating operational training tools. I was also the Backup Bank Secrecy Act Compliance Officer. Supervised the Call center prior to moving over to Branch Support.
+
 Education
+
 BACHELOR OF ARTS | 2007 | CALIFORNIA STATE UNIVERSITY FULLERTON
 ·	Major: Criminal Justice
 ASSOCIATE OF SCIENCE | 2003 | RIO HONDO COMMUNITY COLLEGE
