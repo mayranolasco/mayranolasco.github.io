@@ -3,6 +3,7 @@
 [Shrimp](shrimp.html) | [Cholera](cholera.html)
 
 ---
+
 # Cholera Outbreak
 **Tools:** ArcGIS Pro, ArcGIS Online
 
