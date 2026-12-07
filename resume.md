@@ -124,6 +124,7 @@ Affiliations / Training
   (CSDIAI) Educational Seminar  
 
 Court Testimony
+
 · Riverside Hall of Justice	July 31, 2025
 · Riverside Hall of Justice	March 21, 2024
 · Riverside Hall of Justice	June 16, 2022
