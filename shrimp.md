@@ -1,9 +1,8 @@
 [Home](index.html) | [About](about.html) | [Resume](resume.html) |
 [Covid](covid.html) | [Atlanta](atlanta.html) |
 [Shrimp](shrimp.html) | [Cholera](cholera.html)
+---
 
-
---- 
 # Sustainable Shrimp Farm
 
 **Tools:** ArcGIS Pro, ArcGIS Living Atlas, OpenStreetMap
