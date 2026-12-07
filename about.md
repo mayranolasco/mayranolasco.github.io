@@ -1,8 +1,10 @@
-[Home](index.html) | [About](about.html) | [Resume](resume.html) |[Covid](covid.html) | [Atlanta](atlanta.html) |[Shrimp](shrimp.html) | [Cholera](cholera.html)
+[Home](index.html) | [About](about.html) | [Resume](resume.html) |
+[Covid](covid.html) | [Atlanta](atlanta.html) |
+[Shrimp](shrimp.html) | [Cholera](cholera.html)
+
 
 
 ---
-
 
 
 I am currently a Supervising Fingerprint Examiner at Riverside County Sheriff’s. I’ve been with the department for 18 years now; during this time, I’ve developed a comprehensive understanding of crime trends, series, and analytical methodologies. Fingerprint identifications require extreme attention to detail and analytical skills. I can research and identify emerging crime trends and tactical patterns as well. Notably, I have extensive experience working facial recognition, providing viable leads to law enforcement personnel. I can translate complex statistics into actionable intelligence; I regularly provide officers and detectives with the critical information needed in their investigations pertaining to facial recognition, criminal history, tenprint and latent evidence. I have excellent rapport with other stations within the agency as well as allied law enforcement agencies. Additionally, I have experience testifying in court and training deputies on livescan machines, and IBIS devices. I am currently working on obtaining a Crime Analysis certificate and Associate's degree; part of my course work in the Crime and Intelligence program, I familiarized myself with ArgGIS. I’ve produced products such as Bulletins, intelligence briefings, link charts, Risk Assessments and Timelines.
