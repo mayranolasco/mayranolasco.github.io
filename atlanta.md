@@ -21,8 +21,8 @@ The map displays the housing grades given to different cities in Atlanta. Cities
  **A design choice I made and why:** The colors selected for the grades makes it easy for the users to determine at first glance what areas are more desirable. Green generally means go or good, as to red means stop or of higher risk. Additionally, the letter grades are also self-explanatory.
 
 **A limitation of this map:** A limitation of this map: The information does not account for the unhoused or those in the country illegally that may not participate or respond to census or government questionnaires. 
-## What I would do differently
 
-I would make the legend larger and clearer by explaining what each color means.
+**What I would do differently:** I would make the legend larger and clearer by explaining what each color means.
+
 ---
 [Back to all projects](index.html)
