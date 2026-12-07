@@ -23,6 +23,6 @@ The map displays the housing grades given to different cities in Atlanta. Cities
 **A limitation of this map:** A limitation of this map: The information does not account for the unhoused or those in the country illegally that may not participate or respond to census or government questionnaires. 
 ## What I would do differently
 
-[One change I would make to my maps to make them better would be consistent colors and symbols on all three maps to make the comparison easier.]
+I would make the legend larger and clearer by explaining what each color means.
 ---
 [Back to all projects](index.html)
