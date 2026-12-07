@@ -4,7 +4,10 @@
 
 
 --- 
- ## Atlanta Housing 
+## Atlanta Housing 
+**Tools:** ArcGIS Pro
+**Completed:** September 2026
+
 The map displays the housing grades given to different cities in Atlanta. Cities were graded from A-D, making “A” a more desirable, sought out neighborhoods. The grading can help identify if there’s a correlation between lower graded areas and poverty in comparison to those cities with a higher grade level. The information can assist in determining which areas may need to address housing resources and determine whether discriminatory processes are still affecting the communities with the lower grades.
 
 ![Atlanta Housing](images/Layout2.png)
@@ -17,5 +20,8 @@ The map displays the housing grades given to different cities in Atlanta. Cities
  **A design choice I made and why:** The colors selected for the grades makes it easy for the users to determine at first glance what areas are more desirable. Green generally means go or good, as to red means stop or of higher risk. Additionally, the letter grades are also self-explanatory.
 
 **A limitation of this map:** A limitation of this map: The information does not account for the unhoused or those in the country illegally that may not participate or respond to census or government questionnaires. 
+## What I would do differently
 
---- 
+[One change I would make to my maps to make them better would be consistent colors and symbols on all three maps to make the comparison easier.]
+---
+[Back to all projects](index.html)
