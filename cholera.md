@@ -23,7 +23,9 @@ I downloaded and extracted the MAUP_Cholera folder and created a new map in ArcG
 A decision I made that I felt was important was making the pumps red tear drop. I felt that this would make the pumps stand out in all three maps. Although I did use red dots for the cholera deaths in one of the maps, the dots had a black circle in the middle and it helped contrast the red already used for the pumps.
 ## A limitation of this map
 A limitation to this map is how the grouping of the data can change how the cholera outbreak appears and how people interpret the results. Some of the dots on the map are close together and overlap, making it difficult to determine the exact number of deaths.
+
 ## What I would do differently
-One change I would make to my maps to make them better would be consistent colors and symbols on all three maps to make the comparison easier.
+One change I would make to my maps to make them better would be I would use consistent color and symbols on all three maps to make the comparison easier.
+
 ---
 [Back to all projects](index.html)
