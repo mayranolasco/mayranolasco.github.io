@@ -38,6 +38,7 @@ BACHELOR OF ARTS | 2007 | CALIFORNIA STATE UNIVERSITY FULLERTON
 ASSOCIATE OF SCIENCE | 2003 | RIO HONDO COMMUNITY COLLEGE
 ·	Major: Administration of Justice
 ·	Related coursework: Forensic Certification program. Fingerprint Classification Certificate. | 2001 | 
+
 CERTIFICATE | 2025-2026 | MORENO VALLEY COMMUNITY COLLEGE
 ·	Crime Analyst Certificate / Associate of Science (In progress)
 
