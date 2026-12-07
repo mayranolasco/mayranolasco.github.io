@@ -1,6 +1,6 @@
 [Home](index.html) | [About](about.html) | [Resume](resume.html) |
-[Kilauea](kilauea.html) | [Ozone](ozone.html) |
-[Habitat](habitat.html) | [Wildfire](wildfire.html)
+[Covid](covid.html) | [Atlanta](atlanta.html) |
+[Shrimp](shrimp.html) | [Cholera](cholera.html)
 ---
 
 [Home](index.html) | [About](about.html) | [Resume](resume.html) |
