@@ -4,6 +4,7 @@
 
 ---
 
+Resume
 [Download as PDF](mayranolasco-resume.pdf)
 
 Objective
