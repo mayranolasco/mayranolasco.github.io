@@ -43,6 +43,7 @@ CERTIFICATE | 2025-2026 | MORENO VALLEY COMMUNITY COLLEGE
 ·	Crime Analyst Certificate / Associate of Science (In progress)
 
 Affiliations / Training
+
 ·	Member of California State Division of the International Association of Identification 
   (CSDIAI)
 ·	Member of the International Association of Identification (IAI) 
