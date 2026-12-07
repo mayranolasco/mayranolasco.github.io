@@ -22,6 +22,7 @@ The colors selected are an accurate representation of what the area looks like. 
 ## A limitation of this map
 A limitation to this map is that it relies on weighted criteria and available data, which is not a real-world condition. Some locations identified as suitable may not actually be suitable enough for a shrimp farm.
 ## What I would do differently
-One thing I would improve the accuracy of locating a suitable location for a shrimp farm would be that I would use more recent satellite imagery and more up to date geographic data to ensure more accurate results. I would also evaluate the weighting system to make sure each criterion has the same level of importance.
+One thing I would do to improve the accuracy of locating a suitable location for a shrimp farm would be that I would use more recent satellite imagery and more up to date geographic data to ensure more accurate results. I would also evaluate the weighting system to make sure each criterion has the same level of importance.
+
 ---
 [Back to all projects](index.html)
